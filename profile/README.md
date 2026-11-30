@@ -1,12 +1,19 @@
-# Blue Diamond IT
+<p align="center">
+  <img src="https://raw.githubusercontent.com/BlueDiamondIT/.github/main/profile/logo.png" alt="Blue Diamond IT logo" width="180">
+</p>
 
-### Enterprise IT Infrastructure Education
+<h1 align="center">Blue Diamond IT</h1>
 
-**Learn. Build. Deploy. Operate.**
+<h3 align="center">Enterprise IT Infrastructure Education</h3>
 
-[![YouTube](https://img.shields.io/badge/YouTube-BlueDiamondIT-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@BlueDiamondIT)
-[![Website](https://img.shields.io/badge/Website-BlueDiamondIT-0078D4?style=for-the-badge)](https://bluediamondit.net/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-BlueDiamondIT-0A66C2?style=for-the-badge)](https://www.linkedin.com/company/bluediamondit/)
+<p align="center"><strong>Learn. Build. Deploy. Operate.</strong></p>
+
+<p align="center">
+  <a href="https://www.youtube.com/@BlueDiamondIT"><img src="https://img.shields.io/badge/YouTube-BlueDiamondIT-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+  <a href="https://bluediamondit.net/"><img src="https://img.shields.io/badge/Website-BlueDiamondIT-0078D4?style=for-the-badge" alt="Website"></a>
+  <a href="https://www.linkedin.com/company/bluediamondit/"><img src="https://img.shields.io/badge/LinkedIn-BlueDiamondIT-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/joneskevind/"><img src="https://img.shields.io/badge/Instructor-Kevin%20Jones-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Instructor LinkedIn"></a>
+</p>
 
 ---
 
@@ -19,6 +26,12 @@ We cover the enterprise infrastructure lifecycle, from foundational concepts and
 This GitHub organization is the companion resource for the [Blue Diamond IT YouTube channel](https://www.youtube.com/@BlueDiamondIT). As instructional content is released, supporting documentation, laboratory exercises, configurations, and scripts will be published in the corresponding repositories.
 
 Whether you are beginning your IT career, advancing your technical skills, or expanding your professional engineering knowledge, our goal is to help you understand not only how a technology works, but also how and why it is implemented.
+
+## Meet the Instructor
+
+**Kevin Jones** is the instructor behind the Blue Diamond IT educational series, guiding learners through enterprise IT infrastructure concepts, hands-on laboratory exercises, practical deployments, and technical demonstrations.
+
+Connect with Kevin on [LinkedIn](https://www.linkedin.com/in/joneskevind/) for professional networking.
 
 ## Our Approach
 
@@ -150,6 +163,7 @@ Do not publish production credentials, private keys, customer data, or sensitive
 | [GitHub — BlueDiamondIT](https://github.com/BlueDiamondIT) | Companion documentation, configurations, scripts, and lab resources |
 | [Website — bluediamondit.net](https://bluediamondit.net/) | Business information and services |
 | [LinkedIn — Blue Diamond IT](https://www.linkedin.com/company/bluediamondit/) | Professional updates and networking |
+| [LinkedIn — Kevin Jones (Instructor)](https://www.linkedin.com/in/joneskevind/) | Connect with the instructor and professional networking |
 
 ---
 
