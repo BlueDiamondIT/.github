@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/BlueDiamondIT/.github/main/profile/logo.png" alt="Blue Diamond IT logo" width="180">
+  <img src="https://raw.githubusercontent.com/BlueDiamondIT/.github/refs/heads/main/profile/logo.png" alt="Blue Diamond IT logo" width="180">
 </p>
 
 <h1 align="center">Blue Diamond IT</h1>
