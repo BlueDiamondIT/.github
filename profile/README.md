@@ -46,7 +46,7 @@ Connect with Kevin on [LinkedIn](https://www.linkedin.com/in/joneskevind/) for p
 
 Our curriculum spans networking, systems administration, infrastructure engineering, and the technologies that support enterprise IT operations. The following areas represent planned coverage; individual series and resources will be published as they are developed and validated.
 
-### Networking and Enterprise Architecture
+### <img src="https://raw.githubusercontent.com/BlueDiamondIT/.github/refs/heads/main/profile/assets/NetworkSymbol.webp" width="40" align="absmiddle">Networking and Enterprise Architecture
 
 - Networking foundations, the OSI model, TCP/IP, Ethernet, and IP addressing
 - Cisco IOS and enterprise switch deployment
@@ -55,7 +55,7 @@ Our curriculum spans networking, systems administration, infrastructure engineer
 - Network security, access control, secure management, and AAA
 - Network operations, monitoring, logging, SNMP, and troubleshooting
 
-### Windows Server and Microsoft Infrastructure
+### <img src="https://raw.githubusercontent.com/BlueDiamondIT/.github/refs/heads/main/profile/assets/ServerSymbol.webp" width="40" align="absmiddle">Windows Server and Microsoft Infrastructure
 
 - Windows Server 2025 installation, configuration, deployment, and administration
 - Windows Server roles, features, and core infrastructure services
@@ -67,7 +67,7 @@ Our curriculum spans networking, systems administration, infrastructure engineer
 - PowerShell-based systems administration and automation
 - Integration with virtualization and enterprise network infrastructure
 
-### Linux Server Administration
+### <img src="https://raw.githubusercontent.com/BlueDiamondIT/.github/refs/heads/main/profile/assets/TerminalSymbol.webp" width="40" align="absmiddle">Linux Server Administration
 
 - Ubuntu Server and CentOS Stream
 - Operating system installation, configuration, and administration
@@ -76,7 +76,7 @@ Our curriculum spans networking, systems administration, infrastructure engineer
 - System hardening, logging, maintenance, and troubleshooting
 - Shell scripting and administrative automation
 
-### Virtualization and Lab Engineering
+### <img src="https://raw.githubusercontent.com/BlueDiamondIT/.github/refs/heads/main/profile/assets/VirtualLabSymbol.webp" width="40" align="absmiddle">Virtualization and Lab Engineering
 
 - Microsoft Hyper-V and virtual machine deployment
 - Virtual networking and enterprise laboratory design
@@ -84,14 +84,14 @@ Our curriculum spans networking, systems administration, infrastructure engineer
 - Physical networking equipment and hybrid physical/virtual lab environments
 - Resource planning, isolation, repeatable deployments, and technical validation
 
-### Infrastructure Applications and Services
+### <img src="https://raw.githubusercontent.com/BlueDiamondIT/.github/refs/heads/main/profile/assets/DatabaseSymbol.webp" width="40" align="absmiddle"> Infrastructure Applications and Services
 
 - Zabbix monitoring and infrastructure observability
 - PostgreSQL database infrastructure
 - Apache HTTP Server and supporting infrastructure services
 - Application installation, configuration, integration, security, and operations
 
-### Infrastructure Security, Automation, and Engineering Practices
+### <img src="https://raw.githubusercontent.com/BlueDiamondIT/.github/refs/heads/main/profile/assets/SecuritySymbol.webp" width="40" align="absmiddle">Infrastructure Security, Automation, and Engineering Practices
 
 - Infrastructure security, system hardening, least privilege, and secure administration
 - Credential management and responsible handling of sensitive information
